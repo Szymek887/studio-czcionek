@@ -1,0 +1,12 @@
+# Środowisko Pythona i pliki tymczasowe
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+
+# Dane badań: podpisy i odpowiedzi oceniających zostają na komputerze
+studio/dane/
+
+# Podsumowania do zgłoszeń na GitLabie
+podsumowanie-*/

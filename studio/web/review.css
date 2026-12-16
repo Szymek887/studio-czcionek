@@ -1,0 +1,22 @@
+.rv { max-width: 1000px; margin: 0 auto; background: var(--sheet); border-radius: 8px; padding: 28px 32px 32px; }
+.rv > * + * { margin-top: 16px; }
+.rv-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.rv-bar { height: 6px; background: var(--paper); border-radius: 3px; overflow: hidden; }
+.rv-bar i { display: block; height: 100%; background: var(--action); }
+.rv-size { border-top: 1px solid var(--line); padding-top: 14px; }
+.rv-size > div:first-child { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.rv-text { color: #000; line-height: 1.35; padding: .12em 0; overflow-wrap: anywhere; }
+.rv-size.next { border-top: 2px solid var(--action); padding-top: 13px; }
+.rv-scale { display: flex; align-items: center; gap: 5px; border: 0; padding: 0; margin: 0; }
+.rv-scale span { font-size: 14px; color: var(--soft); margin: 0 5px; }
+.rv-scale label { position: relative; }
+.rv-scale input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.rv-scale b { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #9fb0bf; border-radius: 6px; font-weight: 600; }
+.rv-scale input:hover + b { border-color: var(--action); }
+.rv-scale input:checked + b { background: var(--action); border-color: var(--action); color: #fff; }
+.rv-scale input:focus-visible + b { outline: 3px solid var(--guide); outline-offset: 2px; }
+.rv-stage { width: 100%; min-height: 220px; padding: 28px; border: 1px solid var(--guide); background: var(--sheet); font-weight: 400; color: #000; line-height: 1.5; user-select: none; }
+.rv-chars { font-size: 36px; line-height: 1.5; color: #000; overflow-wrap: anywhere; padding: 8px 0; }
+.rv-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+kbd { font: inherit; font-size: .9em; padding: 1px 7px; border: 1px solid #9fb0bf; border-bottom-width: 2px; border-radius: 4px; background: var(--sheet); }
+@media (max-width: 640px) { .rv { padding: 20px 16px; } }

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ocena czcionek</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<main id="main"></main>
+<script>/*DATA*/</script>
+<script>/*REVIEW*/</script>
+<script>
+Review.start(document.getElementById("main"), window.RATING, {
+  finish(session) { Review.download(`oceny_${session.rater.replace(/[^\p{L}\p{N}]+/gu, "_") || "anonim"}_${session.id.slice(0, 4)}.json`, JSON.stringify(session)); },
+  doneText: "Plik z ocenami został pobrany. Odeślij go osobie, która prowadzi badanie.",
+  againLabel: "Pobierz plik jeszcze raz"
+});
+</script>
+</body>
+</html>
